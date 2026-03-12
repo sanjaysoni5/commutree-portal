@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://commutree-portal.vercel.app/sitemap.xml
