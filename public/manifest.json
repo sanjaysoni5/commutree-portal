@@ -1,0 +1,10 @@
+{
+  "name": "CommuTree",
+  "short_name": "CommuTree",
+  "description": "Digital Family Tree & Matrimony for 400+ Communities",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#f9fafb",
+  "theme_color": "#15803d",
+  "icons": []
+}
