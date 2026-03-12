@@ -1,11 +1,18 @@
+import type { Metadata } from "next";
 import Link from "next/link";
-import { getAllCommunities, getAllInfluencers } from "@/lib/data";
-import { getPlayStoreUrl, getSiteUrl } from "@/lib/seo";
+import { getAllCommunities, getAllInfluencers, APP_STATS } from "@/lib/data";
+import { buildMetadata, getPlayStoreUrl, getSiteUrl } from "@/lib/seo";
 import StatsBar from "@/components/StatsBar";
 import CommunityCard from "@/components/CommunityCard";
 import InfluencerCard from "@/components/InfluencerCard";
 import DownloadCTA from "@/components/DownloadCTA";
 import JsonLd from "@/components/JsonLd";
+
+export const metadata: Metadata = buildMetadata({
+  title: "Digital Family Tree & Matrimony for 400+ Communities",
+  description: "Digital Family Tree & Matrimony for 400+ Communities. Build your parivaar vriksh, find verified rishte, and connect with your samaj.",
+  path: "/",
+});
 
 export default function HomePage() {
   const communities = getAllCommunities();
@@ -18,9 +25,9 @@ export default function HomePage() {
 
   const stats = [
     { label: "Families", value: `${totalFamilies.toLocaleString()}+` },
-    { label: "Communities", value: "400+" },
-    { label: "Downloads", value: "16L+" },
-    { label: "Play Store Rating", value: "4.69" },
+    { label: "Communities", value: APP_STATS.communityCount },
+    { label: "Downloads", value: APP_STATS.downloads },
+    { label: "Play Store Rating", value: APP_STATS.rating },
   ];
 
   // JSON-LD: WebSite schema
@@ -55,8 +62,8 @@ export default function HomePage() {
     applicationCategory: "SocialNetworkingApplication",
     aggregateRating: {
       "@type": "AggregateRating",
-      ratingValue: "4.69",
-      ratingCount: "16000",
+      ratingValue: APP_STATS.rating,
+      ratingCount: APP_STATS.ratingCount,
       bestRating: "5",
     },
     offers: {

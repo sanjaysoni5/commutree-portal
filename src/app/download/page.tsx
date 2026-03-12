@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { getAllCommunities } from "@/lib/data";
+import { getAllCommunities, APP_STATS } from "@/lib/data";
 import { buildMetadata, getPlayStoreUrl, getSiteUrl } from "@/lib/seo";
 import Breadcrumb from "@/components/Breadcrumb";
 import StatsBar from "@/components/StatsBar";
@@ -20,9 +20,9 @@ export default function DownloadPage() {
 
   const stats = [
     { label: "Families", value: `${totalFamilies.toLocaleString()}+` },
-    { label: "Communities", value: "400+" },
-    { label: "Downloads", value: "16L+" },
-    { label: "Play Store Rating", value: "4.69" },
+    { label: "Communities", value: APP_STATS.communityCount },
+    { label: "Downloads", value: APP_STATS.downloads },
+    { label: "Play Store Rating", value: APP_STATS.rating },
   ];
 
   // JSON-LD: MobileApplication schema
@@ -34,8 +34,8 @@ export default function DownloadPage() {
     applicationCategory: "SocialNetworkingApplication",
     aggregateRating: {
       "@type": "AggregateRating",
-      ratingValue: "4.69",
-      ratingCount: "16000",
+      ratingValue: APP_STATS.rating,
+      ratingCount: APP_STATS.ratingCount,
       bestRating: "5",
     },
     offers: {
@@ -50,26 +50,6 @@ export default function DownloadPage() {
       "Digital Family Tree (Parivaar Vriksh)",
       "Verified Matrimony Profiles",
       "Community News & Updates",
-    ],
-  };
-
-  // JSON-LD: BreadcrumbList schema
-  const breadcrumbSchema: Record<string, unknown> = {
-    "@context": "https://schema.org",
-    "@type": "BreadcrumbList",
-    itemListElement: [
-      {
-        "@type": "ListItem",
-        position: 1,
-        name: "Home",
-        item: siteUrl,
-      },
-      {
-        "@type": "ListItem",
-        position: 2,
-        name: "Download",
-        item: `${siteUrl}/download`,
-      },
     ],
   };
 
@@ -97,7 +77,6 @@ export default function DownloadPage() {
   return (
     <>
       <JsonLd data={mobileAppSchema} />
-      <JsonLd data={breadcrumbSchema} />
 
       <Breadcrumb items={[{ name: "Download", href: "/download" }]} />
 
@@ -139,9 +118,9 @@ export default function DownloadPage() {
 
       {/* Large Play Store Button */}
       <section className="bg-green-50 border border-green-200 rounded-xl p-8 text-center my-10">
-        <h3 className="text-2xl font-bold text-green-800 mb-2">
+        <h2 className="text-2xl font-bold text-green-800 mb-2">
           Get CommuTree Now
-        </h3>
+        </h2>
         <p className="text-green-600 mb-6">
           Family Tree · Matrimony · Community News
         </p>

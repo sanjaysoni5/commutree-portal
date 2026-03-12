@@ -5,6 +5,14 @@ import communitiesData from "../../data/communities.json";
 import gotrasData from "../../data/gotras.json";
 import citiesData from "../../data/cities.json";
 
+export const APP_STATS = {
+  totalFamilies: "5,40,000+",
+  communityCount: "400+",
+  downloads: "16L+",
+  rating: "4.69",
+  ratingCount: "16000",
+} as const;
+
 const influencers = influencersData as Influencer[];
 const communities = communitiesData as Community[];
 const gotras = gotrasData as Gotra[];

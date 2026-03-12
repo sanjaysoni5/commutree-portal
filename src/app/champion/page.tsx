@@ -32,26 +32,6 @@ export default function ChampionPage() {
     },
   };
 
-  // JSON-LD: BreadcrumbList schema
-  const breadcrumbSchema: Record<string, unknown> = {
-    "@context": "https://schema.org",
-    "@type": "BreadcrumbList",
-    itemListElement: [
-      {
-        "@type": "ListItem",
-        position: 1,
-        name: "Home",
-        item: siteUrl,
-      },
-      {
-        "@type": "ListItem",
-        position: 2,
-        name: "Become a Champion",
-        item: `${siteUrl}/champion`,
-      },
-    ],
-  };
-
   const benefits = [
     {
       title: "Verified Badge",
@@ -103,7 +83,6 @@ export default function ChampionPage() {
   return (
     <>
       <JsonLd data={webPageSchema} />
-      <JsonLd data={breadcrumbSchema} />
 
       <Breadcrumb items={[{ name: "Become a Champion", href: "/champion" }]} />
 
@@ -196,9 +175,9 @@ export default function ChampionPage() {
 
       {/* Play Store CTA */}
       <section className="bg-amber-50 border border-amber-200 rounded-xl p-6 text-center my-10">
-        <h3 className="text-xl font-bold text-amber-800 mb-2">
+        <h2 className="text-xl font-bold text-amber-800 mb-2">
           Ready to Lead Your Samaj?
-        </h3>
+        </h2>
         <p className="text-amber-700 mb-4">
           Download CommuTree and apply to become a Champion today.
         </p>
