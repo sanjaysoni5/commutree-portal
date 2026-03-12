@@ -1,0 +1,12 @@
+[
+  {"slug":"mumbai","nameEn":"Mumbai","nameGu":"મુંબઈ","state":"Maharashtra"},
+  {"slug":"ahmedabad","nameEn":"Ahmedabad","nameGu":"અમદાવાદ","state":"Gujarat"},
+  {"slug":"surat","nameEn":"Surat","nameGu":"સુરત","state":"Gujarat"},
+  {"slug":"jaipur","nameEn":"Jaipur","nameGu":"જયપુર","state":"Rajasthan"},
+  {"slug":"udaipur","nameEn":"Udaipur","nameGu":"ઉદયપુર","state":"Rajasthan"},
+  {"slug":"jodhpur","nameEn":"Jodhpur","nameGu":"જોધપુર","state":"Rajasthan"},
+  {"slug":"delhi","nameEn":"Delhi","nameGu":"દિલ્હી","state":"Delhi"},
+  {"slug":"kutch","nameEn":"Kutch","nameGu":"કચ્છ","state":"Gujarat"},
+  {"slug":"chittorgarh","nameEn":"Chittorgarh","nameGu":"ચિત્તોડગઢ","state":"Rajasthan"},
+  {"slug":"matheran","nameEn":"Matheran","nameGu":"માથેરાન","state":"Maharashtra"}
+]
