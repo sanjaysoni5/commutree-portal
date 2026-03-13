@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none">
+  <rect width="200" height="200" rx="16" fill="#FFFBEB"/>
+  <!-- Spotlight rays -->
+  <path d="M100 20 L80 80 L120 80Z" fill="#F59E0B" opacity="0.1"/>
+  <path d="M60 30 L70 80 L40 80Z" fill="#F59E0B" opacity="0.06"/>
+  <path d="M140 30 L130 80 L160 80Z" fill="#F59E0B" opacity="0.06"/>
+  <!-- Podium -->
+  <rect x="70" y="130" width="60" height="50" rx="4" fill="#D97706"/>
+  <rect x="75" y="135" width="50" height="45" rx="2" fill="#F59E0B" opacity="0.3"/>
+  <!-- "1" on podium -->
+  <rect x="96" y="148" width="8" height="18" rx="2" fill="white" opacity="0.6"/>
+  <!-- Winner person -->
+  <circle cx="100" cy="100" r="18" fill="#FDE68A"/>
+  <circle cx="100" cy="94" r="8" fill="#FBBF24"/>
+  <rect x="90" y="105" width="20" height="14" rx="7" fill="#D97706" opacity="0.5"/>
+  <!-- Arms raised -->
+  <line x1="88" y1="108" x2="72" y2="90" stroke="#D97706" stroke-width="2.5" stroke-linecap="round" opacity="0.5"/>
+  <line x1="112" y1="108" x2="128" y2="90" stroke="#D97706" stroke-width="2.5" stroke-linecap="round" opacity="0.5"/>
+  <!-- Left small person -->
+  <circle cx="40" cy="145" r="12" fill="#FDE68A" opacity="0.7"/>
+  <circle cx="40" cy="140" r="5" fill="#FBBF24" opacity="0.7"/>
+  <rect x="34" y="148" width="12" height="10" rx="5" fill="#16A34A" opacity="0.3"/>
+  <!-- Right small person -->
+  <circle cx="160" cy="145" r="12" fill="#FDE68A" opacity="0.7"/>
+  <circle cx="160" cy="140" r="5" fill="#FBBF24" opacity="0.7"/>
+  <rect x="154" y="148" width="12" height="10" rx="5" fill="#16A34A" opacity="0.3"/>
+  <!-- Celebration sparkles -->
+  <circle cx="65" cy="70" r="3" fill="#F59E0B" opacity="0.5"/>
+  <circle cx="135" cy="65" r="4" fill="#F59E0B" opacity="0.4"/>
+  <circle cx="50" cy="50" r="2" fill="#D97706" opacity="0.4"/>
+  <circle cx="150" cy="48" r="2.5" fill="#D97706" opacity="0.4"/>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  <rect width="400" height="300" rx="16" fill="#FFF7ED"/>
+  <!-- Left profile card -->
+  <rect x="40" y="60" width="130" height="180" rx="16" fill="white" stroke="#16A34A" stroke-width="2"/>
+  <circle cx="105" cy="120" r="30" fill="#DCFCE7"/>
+  <circle cx="105" cy="112" r="12" fill="#FDE68A"/>
+  <rect x="93" y="128" width="24" height="18" rx="8" fill="#16A34A" opacity="0.4"/>
+  <rect x="65" y="165" width="80" height="8" rx="4" fill="#E5E7EB"/>
+  <rect x="75" y="180" width="60" height="6" rx="3" fill="#E5E7EB"/>
+  <rect x="70" y="200" width="70" height="6" rx="3" fill="#E5E7EB"/>
+  <!-- Right profile card -->
+  <rect x="230" y="60" width="130" height="180" rx="16" fill="white" stroke="#D97706" stroke-width="2"/>
+  <circle cx="295" cy="120" r="30" fill="#FEF3C7"/>
+  <circle cx="295" cy="112" r="12" fill="#FDE68A"/>
+  <rect x="283" y="128" width="24" height="18" rx="8" fill="#D97706" opacity="0.4"/>
+  <rect x="255" y="165" width="80" height="8" rx="4" fill="#E5E7EB"/>
+  <rect x="265" y="180" width="60" height="6" rx="3" fill="#E5E7EB"/>
+  <rect x="260" y="200" width="70" height="6" rx="3" fill="#E5E7EB"/>
+  <!-- Heart connection -->
+  <path d="M200 130 C200 110 175 100 175 120 C175 140 200 155 200 155 C200 155 225 140 225 120 C225 100 200 110 200 130Z" fill="#EF4444" opacity="0.7"/>
+  <!-- Verified badge -->
+  <circle cx="330" cy="75" r="16" fill="#16A34A"/>
+  <path d="M322 75 L328 81 L340 69" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

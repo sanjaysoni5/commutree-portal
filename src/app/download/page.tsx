@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import { getAllCommunities, APP_STATS } from "@/lib/data";
 import { buildMetadata, getPlayStoreUrl, getSiteUrl } from "@/lib/seo";
 import Breadcrumb from "@/components/Breadcrumb";
@@ -59,18 +60,24 @@ export default function DownloadPage() {
       subtitle: "Parivaar Vriksh",
       description:
         "Create and share your digital family tree. Connect with relatives across generations, preserve your family heritage, and discover your roots.",
+      image: "/images/feature-family-tree.svg",
+      alt: "Branching family tree spanning four generations",
     },
     {
       title: "Verified Matrimony",
       subtitle: "Rishte",
       description:
         "Find verified matrimony profiles within your samaj. Filter by gotra, city, education, and more. Trusted matches from known families.",
+      image: "/images/feature-matrimony.svg",
+      alt: "Two profile cards connected with a heart and verified badge",
     },
     {
       title: "Community News",
       subtitle: "Samaj Samachar",
       description:
         "Stay updated with news, events, and announcements from your community. Never miss an important update from your samaj.",
+      image: "/images/feature-community-news.svg",
+      alt: "Smartphone showing a community news feed",
     },
   ];
 
@@ -108,6 +115,16 @@ export default function DownloadPage() {
               key={feature.title}
               className="bg-white border border-gray-200 rounded-xl p-6"
             >
+              <div className="aspect-[4/3] mb-4">
+                <Image
+                  src={feature.image}
+                  alt={feature.alt}
+                  width={400}
+                  height={300}
+                  className="w-full h-full object-contain"
+                  sizes="(max-width: 768px) 100vw, 33vw"
+                />
+              </div>
               <h3 className="font-bold text-gray-900 text-lg mb-1">{feature.title}</h3>
               <p className="text-sm text-green-600 font-medium mb-3">{feature.subtitle}</p>
               <p className="text-sm text-gray-600 leading-relaxed">{feature.description}</p>

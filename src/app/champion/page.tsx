@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import { getAllCommunities } from "@/lib/data";
 import { buildMetadata, getPlayStoreUrl, getSiteUrl } from "@/lib/seo";
 import Breadcrumb from "@/components/Breadcrumb";
@@ -37,25 +38,29 @@ export default function ChampionPage() {
       title: "Verified Badge",
       description:
         "Get a verified champion badge on your profile, visible to all community members.",
-      icon: "✓",
+      image: "/images/champion-verified.svg",
+      alt: "Golden verified badge on a user profile card",
     },
     {
       title: "Free Premium Features",
       description:
         "Access premium matrimonial features, priority listing, and advanced family tree tools at no cost.",
-      icon: "★",
+      image: "/images/champion-premium.svg",
+      alt: "Premium crown with unlocked family tree features",
     },
     {
       title: "Milestone Rewards",
       description:
         "Earn rewards as you help more families join. Unlock benefits at every milestone.",
-      icon: "▲",
+      image: "/images/champion-milestones.svg",
+      alt: "Progress bar with milestone trophies and rewards",
     },
     {
       title: "Community Recognition",
       description:
         "Be recognized as your samaj's digital leader. Get featured on the CommuTree portal.",
-      icon: "♦",
+      image: "/images/champion-recognition.svg",
+      alt: "Person celebrated on a podium by community members",
     },
   ];
 
@@ -124,10 +129,14 @@ export default function ChampionPage() {
               key={benefit.title}
               className="bg-amber-50 border border-amber-200 rounded-xl p-5"
             >
-              <div className="flex items-start gap-3">
-                <span className="text-2xl text-amber-600 flex-shrink-0">
-                  {benefit.icon}
-                </span>
+              <div className="flex items-start gap-4">
+                <Image
+                  src={benefit.image}
+                  alt={benefit.alt}
+                  width={48}
+                  height={48}
+                  className="flex-shrink-0 w-12 h-12 object-contain"
+                />
                 <div>
                   <h3 className="font-semibold text-amber-800 mb-1">{benefit.title}</h3>
                   <p className="text-sm text-amber-700">{benefit.description}</p>

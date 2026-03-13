@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import { getPlayStoreUrl } from "@/lib/seo";
 import DownloadCTA from "@/components/DownloadCTA";
@@ -16,6 +17,14 @@ export default function NotFound() {
 
   return (
     <div className="text-center py-16">
+      <Image
+        src="/images/not-found.svg"
+        alt="Person looking at a broken tree branch with a magnifying glass"
+        width={192}
+        height={192}
+        className="mx-auto mb-6 object-contain"
+        sizes="192px"
+      />
       <h1 className="text-4xl font-bold text-gray-900 mb-4">Page Not Found</h1>
       <p className="text-lg text-gray-600 mb-8 max-w-md mx-auto">
         Sorry, the page you are looking for does not exist or may have been moved.

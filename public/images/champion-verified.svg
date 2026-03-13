@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none">
+  <rect width="200" height="200" rx="16" fill="#FFFBEB"/>
+  <!-- Profile card -->
+  <rect x="40" y="30" width="120" height="140" rx="14" fill="white" stroke="#D97706" stroke-width="2"/>
+  <circle cx="100" cy="75" r="25" fill="#FEF3C7"/>
+  <circle cx="100" cy="68" r="10" fill="#FDE68A"/>
+  <rect x="88" y="82" width="24" height="16" rx="8" fill="#D97706" opacity="0.35"/>
+  <rect x="65" y="112" width="70" height="6" rx="3" fill="#E5E7EB"/>
+  <rect x="75" y="124" width="50" height="5" rx="2.5" fill="#E5E7EB"/>
+  <rect x="70" y="140" width="60" height="5" rx="2.5" fill="#E5E7EB"/>
+  <!-- Verified badge -->
+  <circle cx="140" cy="45" r="20" fill="#F59E0B"/>
+  <circle cx="140" cy="45" r="16" fill="#D97706"/>
+  <path d="M131 45 L137 51 L151 37" stroke="white" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

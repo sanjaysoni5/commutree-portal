@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
+import Image from "next/image";
 import Link from "next/link";
 import {
   getAllCommunities,
@@ -150,6 +151,21 @@ export default async function SamajPage({
           )}
         </section>
       )}
+
+      {/* Family Tree Example */}
+      <section className="my-8">
+        <Image
+          src="/images/family-tree-demo.jpg"
+          alt="Example: Chheda family tree on CommuTree"
+          width={1600}
+          height={1120}
+          className="w-full h-auto rounded-xl shadow-md"
+          sizes="(max-width: 768px) 100vw, 800px"
+        />
+        <p className="text-sm text-gray-500 mt-2 text-center">
+          Example: Chheda family tree on CommuTree
+        </p>
+      </section>
 
       {/* Gotras grid */}
       {gotras.length > 0 && (

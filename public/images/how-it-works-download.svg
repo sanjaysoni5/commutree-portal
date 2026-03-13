@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" rx="24" fill="#F0FDF4"/>
+  <!-- Phone -->
+  <rect x="150" y="80" width="100" height="180" rx="16" fill="white" stroke="#16A34A" stroke-width="3"/>
+  <rect x="162" y="100" width="76" height="130" rx="4" fill="#DCFCE7"/>
+  <!-- Tree icon on phone screen -->
+  <circle cx="200" cy="130" r="12" fill="#16A34A" opacity="0.7"/>
+  <circle cx="180" cy="160" r="10" fill="#16A34A" opacity="0.5"/>
+  <circle cx="220" cy="160" r="10" fill="#16A34A" opacity="0.5"/>
+  <line x1="200" y1="142" x2="185" y2="155" stroke="#16A34A" stroke-width="2"/>
+  <line x1="200" y1="142" x2="215" y2="155" stroke="#16A34A" stroke-width="2"/>
+  <rect x="178" y="185" width="44" height="16" rx="8" fill="#16A34A"/>
+  <circle cx="200" cy="250" r="6" fill="#D1D5DB"/>
+  <!-- Person left -->
+  <circle cx="90" cy="180" r="24" fill="#FDE68A"/>
+  <rect x="70" y="210" width="40" height="50" rx="12" fill="#16A34A" opacity="0.6"/>
+  <!-- Person right -->
+  <circle cx="310" cy="180" r="24" fill="#FDE68A"/>
+  <rect x="290" y="210" width="40" height="50" rx="12" fill="#16A34A" opacity="0.6"/>
+  <!-- Person center-right (child) -->
+  <circle cx="310" cy="280" r="18" fill="#FDE68A"/>
+  <rect x="296" y="302" width="28" height="36" rx="10" fill="#16A34A" opacity="0.4"/>
+  <!-- Connection lines -->
+  <path d="M114 195 L150 185" stroke="#16A34A" stroke-width="2" stroke-dasharray="4 4" opacity="0.4"/>
+  <path d="M286 195 L250 185" stroke="#16A34A" stroke-width="2" stroke-dasharray="4 4" opacity="0.4"/>
+</svg>

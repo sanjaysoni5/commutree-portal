@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" rx="24" fill="#F0FDF4"/>
+  <!-- Center person -->
+  <circle cx="200" cy="170" r="30" fill="#16A34A" opacity="0.2"/>
+  <circle cx="200" cy="160" r="14" fill="#FDE68A"/>
+  <rect x="186" y="178" width="28" height="24" rx="10" fill="#16A34A" opacity="0.6"/>
+  <!-- Top person -->
+  <circle cx="200" cy="70" r="22" fill="#16A34A" opacity="0.15"/>
+  <circle cx="200" cy="62" r="10" fill="#FDE68A"/>
+  <rect x="190" y="75" width="20" height="18" rx="8" fill="#D97706" opacity="0.5"/>
+  <!-- Top-left -->
+  <circle cx="100" cy="110" r="22" fill="#16A34A" opacity="0.15"/>
+  <circle cx="100" cy="102" r="10" fill="#FDE68A"/>
+  <rect x="90" y="115" width="20" height="18" rx="8" fill="#16A34A" opacity="0.5"/>
+  <!-- Top-right -->
+  <circle cx="300" cy="110" r="22" fill="#16A34A" opacity="0.15"/>
+  <circle cx="300" cy="102" r="10" fill="#FDE68A"/>
+  <rect x="290" y="115" width="20" height="18" rx="8" fill="#D97706" opacity="0.5"/>
+  <!-- Bottom-left -->
+  <circle cx="100" cy="250" r="22" fill="#16A34A" opacity="0.15"/>
+  <circle cx="100" cy="242" r="10" fill="#FDE68A"/>
+  <rect x="90" y="255" width="20" height="18" rx="8" fill="#16A34A" opacity="0.5"/>
+  <!-- Bottom-right -->
+  <circle cx="300" cy="250" r="22" fill="#16A34A" opacity="0.15"/>
+  <circle cx="300" cy="242" r="10" fill="#FDE68A"/>
+  <rect x="290" y="255" width="20" height="18" rx="8" fill="#D97706" opacity="0.5"/>
+  <!-- Bottom person -->
+  <circle cx="200" cy="300" r="22" fill="#16A34A" opacity="0.15"/>
+  <circle cx="200" cy="292" r="10" fill="#FDE68A"/>
+  <rect x="190" y="305" width="20" height="18" rx="8" fill="#16A34A" opacity="0.5"/>
+  <!-- Connection lines -->
+  <line x1="200" y1="92" x2="200" y2="140" stroke="#16A34A" stroke-width="2" stroke-dasharray="6 4" opacity="0.4"/>
+  <line x1="122" y1="118" x2="170" y2="155" stroke="#16A34A" stroke-width="2" stroke-dasharray="6 4" opacity="0.4"/>
+  <line x1="278" y1="118" x2="230" y2="155" stroke="#16A34A" stroke-width="2" stroke-dasharray="6 4" opacity="0.4"/>
+  <line x1="122" y1="245" x2="170" y2="195" stroke="#16A34A" stroke-width="2" stroke-dasharray="6 4" opacity="0.4"/>
+  <line x1="278" y1="245" x2="230" y2="195" stroke="#16A34A" stroke-width="2" stroke-dasharray="6 4" opacity="0.4"/>
+  <line x1="200" y1="278" x2="200" y2="200" stroke="#16A34A" stroke-width="2" stroke-dasharray="6 4" opacity="0.4"/>
+  <!-- Cross connections -->
+  <line x1="120" y1="130" x2="120" y2="230" stroke="#D97706" stroke-width="1.5" stroke-dasharray="4 6" opacity="0.25"/>
+  <line x1="280" y1="130" x2="280" y2="230" stroke="#D97706" stroke-width="1.5" stroke-dasharray="4 6" opacity="0.25"/>
+  <line x1="130" y1="260" x2="270" y2="260" stroke="#D97706" stroke-width="1.5" stroke-dasharray="4 6" opacity="0.25"/>
+</svg>

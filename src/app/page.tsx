@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import { getAllCommunities, getAllInfluencers, APP_STATS } from "@/lib/data";
 import { buildMetadata, getPlayStoreUrl, getSiteUrl } from "@/lib/seo";
@@ -83,25 +84,41 @@ export default function HomePage() {
       <JsonLd data={mobileAppSchema} />
 
       {/* Hero Section */}
-      <section className="text-center py-8">
-        <h1 className="text-4xl md:text-5xl font-bold text-gray-900 mb-2">
-          CommuTree
-        </h1>
-        <p className="text-2xl md:text-3xl text-green-700 font-semibold mb-4" lang="gu">
-          આપણા સમાજ ની એપ
-        </p>
-        <h2 className="text-lg md:text-xl text-gray-600 max-w-2xl mx-auto mb-6">
-          Digital Family Tree &amp; Matrimony for 400+ Indian Communities.
-          Build your parivaar vriksh, find verified rishte, and connect with your samaj.
-        </h2>
-        <a
-          href={playStoreUrl}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="inline-block bg-green-600 text-white px-8 py-3 rounded-full font-bold text-lg hover:bg-green-700 transition-colors min-h-[48px]"
-        >
-          Download Free on Google Play
-        </a>
+      <section className="relative py-8 overflow-hidden">
+        <div className="absolute inset-0 opacity-40" style={{ backgroundImage: "url(/images/hero-pattern.svg)", backgroundSize: "200px 200px", backgroundRepeat: "repeat" }} />
+        <div className="relative flex flex-col md:flex-row items-center gap-8">
+          <div className="flex-1 text-center md:text-left">
+            <h1 className="text-4xl md:text-5xl font-bold text-gray-900 mb-2">
+              CommuTree
+            </h1>
+            <p className="text-2xl md:text-3xl text-green-700 font-semibold mb-4" lang="gu">
+              આપણા સમાજ ની એપ
+            </p>
+            <h2 className="text-lg md:text-xl text-gray-600 max-w-2xl mb-6">
+              Digital Family Tree &amp; Matrimony for 400+ Indian Communities.
+              Build your parivaar vriksh, find verified rishte, and connect with your samaj.
+            </h2>
+            <a
+              href={playStoreUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-block bg-green-600 text-white px-8 py-3 rounded-full font-bold text-lg hover:bg-green-700 transition-colors min-h-[48px]"
+            >
+              Download Free on Google Play
+            </a>
+          </div>
+          <div className="flex-1 flex justify-center">
+            <Image
+              src="/images/family-tree-demo.jpg"
+              alt="Example family tree on CommuTree showing multiple generations"
+              width={1600}
+              height={1120}
+              priority
+              className="rounded-xl shadow-lg w-full max-w-lg h-auto"
+              sizes="(max-width: 768px) 100vw, 50vw"
+            />
+          </div>
+        </div>
       </section>
 
       {/* Stats Bar */}
@@ -135,27 +152,27 @@ export default function HomePage() {
           How It Works
         </h2>
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-          <div className="bg-white border border-gray-200 rounded-xl p-6 text-center">
-            <div className="text-3xl font-bold text-green-600 mb-2">1</div>
-            <h3 className="font-semibold text-gray-900 mb-2">Download the App</h3>
-            <p className="text-sm text-gray-600">
-              Get CommuTree free from Google Play Store. Sign up with your mobile number.
-            </p>
-          </div>
-          <div className="bg-white border border-gray-200 rounded-xl p-6 text-center">
-            <div className="text-3xl font-bold text-green-600 mb-2">2</div>
-            <h3 className="font-semibold text-gray-900 mb-2">Build Your Family Tree</h3>
-            <p className="text-sm text-gray-600">
-              Create your digital parivaar vriksh. Add family members, connect generations, and preserve your heritage.
-            </p>
-          </div>
-          <div className="bg-white border border-gray-200 rounded-xl p-6 text-center">
-            <div className="text-3xl font-bold text-green-600 mb-2">3</div>
-            <h3 className="font-semibold text-gray-900 mb-2">Connect with Your Samaj</h3>
-            <p className="text-sm text-gray-600">
-              Find verified rishte, read community news, and stay connected with your samaj across India.
-            </p>
-          </div>
+          {[
+            { step: 1, title: "Download the App", description: "Get CommuTree free from Google Play Store. Sign up with your mobile number.", image: "/images/how-it-works-download.svg", alt: "Family looking at CommuTree app on a smartphone" },
+            { step: 2, title: "Build Your Family Tree", description: "Create your digital parivaar vriksh. Add family members, connect generations, and preserve your heritage.", image: "/images/how-it-works-family-tree.svg", alt: "Digital family tree with connected generations" },
+            { step: 3, title: "Connect with Your Samaj", description: "Find verified rishte, read community news, and stay connected with your samaj across India.", image: "/images/how-it-works-community.svg", alt: "Community of people connected in a network" },
+          ].map((item) => (
+            <div key={item.step} className="bg-white border border-gray-200 rounded-xl p-6 text-center">
+              <div className="aspect-square max-w-[200px] mx-auto mb-4">
+                <Image
+                  src={item.image}
+                  alt={item.alt}
+                  width={200}
+                  height={200}
+                  className="w-full h-full object-contain"
+                  sizes="200px"
+                />
+              </div>
+              <p className="text-xs font-semibold text-green-600 uppercase tracking-wide mb-1">Step {item.step}</p>
+              <h3 className="font-semibold text-gray-900 mb-2">{item.title}</h3>
+              <p className="text-sm text-gray-600">{item.description}</p>
+            </div>
+          ))}
         </div>
       </section>
 
